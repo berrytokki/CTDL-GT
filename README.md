@@ -1,8 +1,8 @@
 # BTL CTDL&GT: phân tích Plants vs. Zombies
 
-**Hạn: toàn bộ xong trong 4 ngày.** Không chia lịch từng ngày, ai xong phần nào đẩy lên phần đó.
+**Hạn: toàn bộ xong trong 4 ngày (30/12/2026).** Không chia lịch từng ngày, ai xong phần nào đẩy lên phần đó.
 
-## 1. Thầy yêu cầu gì
+## 1. Yêu cầu đề tài
 - Nộp: báo cáo Word + video gốc + danh sách mốc thời gian.
 - Video tổng 10–15 phút, tự quay hoặc sưu tầm.
 - Nhóm 4 người: khoảng 5–6 tình huống. Nhóm làm 5 tình huống chính (TH1–TH5) và 3 phân tích điểm thưởng (BN1–BN3).
