@@ -10,7 +10,7 @@
 - Mỗi tình huống: mô tả + mốc thời gian; đề xuất CTDL/giải thuật; cơ sở suy luận và dấu hiệu; độ phức tạp Big-O (nếu liên quan). Phải chứng minh mô hình cho ra hành vi giống video.
 - Điểm thưởng: tối đa +1đ mỗi tình huống đặc biệt (luật ẩn, sai lệch luật, bug, khai thác thuật toán). Không chắc chắn được cộng.
 - Không bình luận chiến thuật thuần túy. Không cần xem mã nguồn, không decompile.
-- Thuyết trình: chiếu video, tạm dừng tại từng mốc. Slide không bắt buộc.
+- Thuyết trình: chiếu video, tạm dừng tại từng mốc. Slide không bắt buộc, có thẻ dùng bút dạ và bảng lúc thuyết trình
 
 ## 2. Phân công
 | Thành viên | Nội dung đảm nhiệm | Sản phẩm bàn giao | Tỉ lệ |
