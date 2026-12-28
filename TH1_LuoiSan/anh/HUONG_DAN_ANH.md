@@ -1,6 +1,5 @@
 # Ảnh của TH1
-Đặt đúng tên file:
 
-- [ ] `TH1-1.png`: bóng mờ cây đang đặt trên một ô trống (màn 1-1). Mốc: …
-- [ ] `TH1-2.png`: ngay sau khi cây đã nằm giữa ô (màn 1-1). Mốc: …
-- [ ] `TH1-3.png`: cây thứ hai được trồng ở ô khác hàng (màn 1-2 đến 1-4). Mốc: …
+- [x] `TH1-1.png`: Chọn thẻ Peashooter, 150 mặt trời. Mốc: 0:04
+- [x] `TH1-2.png`: Peashooter trong ô, còn 50. Mốc: 0:05
+- [x] `TH1-3.png`: Sunflower thứ hai ở hàng khác. Mốc: 1:48

@@ -1,6 +1,5 @@
 # Ảnh của TH5
-Đặt đúng tên file:
 
-- [ ] `TH5-1.png`: mặt trời đang rơi, thấy số mặt trời trước khi nhặt (màn 1-2). Mốc: …
-- [ ] `TH5-2.png`: số mặt trời sau khi nhặt (màn 1-2). Mốc: …
-- [ ] `TH5-3.png`: thẻ cây đang tối vì đang hồi (màn 1-2). Mốc: …
+- [x] `TH5-1.png`: Số dư 25 trước khi nhặt. Mốc: 1:41
+- [x] `TH5-2.png`: Số dư tăng lên 50. Mốc: 1:44
+- [x] `TH5-3.png`: Thẻ Sunflower tối hẳn (phóng to). Mốc: 1:48
