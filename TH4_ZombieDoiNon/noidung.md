@@ -47,9 +47,7 @@ Dấu hiệu 3: Tại mốc 12:37, hình ảnh ghi lại zombie sau khi mất n�
 |---|---|---|---|---|---|
 | 12:07 | Chưa có dữ liệu trước đó được xác định | Zombie xuất hiện với nón còn nguyên | Zombie đang hoạt động và nón vẫn còn | Hình TH4-1.png cho thấy zombie còn đội nón | Có, phù hợp với trạng thái ban đầu |
 | 12:26 | Zombie tiếp cận Wall-nut | Zombie ăn cây | Khi có cây phía trước và zombie chưa chết, zombie chuyển sang trạng thái ăn cây | Hình TH4-2.png cho thấy zombie đang ăn Wall-nut | Có, phù hợp với trạng thái ăn cây |
-| 12:33 | Zombie đã nhận sát thương | Zombie đã nhận sát thương
-Nón rơi
- | Khi lớp bảo vệ bị phá hủy, zombie chuyển sang trạng thái không còn nón | Hình TH4-3.png ghi lại thời điểm nón rơi | Có, phù hợp với trạng thái ăn cây |
+| 12:33 | Zombie đã nhận sát thương | Zombie đã nhận sát thương | Nón rơi | Khi lớp bảo vệ bị phá hủy, zombie chuyển sang trạng thái không còn nón | Hình TH4-3.png ghi lại thời điểm nón rơi | Có, phù hợp với trạng thái ăn cây |
 | 12:37 | Zombie không còn nón | Quan sát zombie sau khi mất nón | Nếu zombie chưa hết máu, zombie vẫn có thể tiếp tục hoạt động | Hình TH4-4.png ghi lại zombie sau khi mất nón | Có, phù hợp với trạng thái ăn cây |
 
 
