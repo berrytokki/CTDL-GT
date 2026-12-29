@@ -3,8 +3,8 @@ Người làm: **Minh** | Màn: 1-3 đến 1-4
 Loại điểm thưởng: Khám phá luật ẩn (chỉ ghi nhận nếu quan sát được sai khác).
 
 ## Ảnh cần có
-- [x] `BN3-1.png`: ngay trước khi nổ, zombie đứng ở mép vùng (màn 1-3). Mốc: …
-- [x] `BN3-2.png`: ngay sau khi nổ, con nào còn sống (màn 1-3). Mốc: …
+- [x] `BN3-1.png`: ngay trước khi nổ, zombie đứng ở mép vùng (màn 1-3). Mốc: 13:20
+- [x] `BN3-2.png`: ngay sau khi nổ, con nào còn sống (màn 1-3). Mốc: 13:22
 
 ## a) Mô tả và mốc thời gian
 
