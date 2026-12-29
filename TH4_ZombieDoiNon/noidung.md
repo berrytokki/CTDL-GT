@@ -51,7 +51,8 @@ Dấu hiệu 3: Tại mốc 12:37, hình ảnh ghi lại zombie sau khi mất n�
 | 12:37 | Zombie không còn nón | Quan sát zombie sau khi mất nón | Nếu zombie chưa hết máu, zombie vẫn có thể tiếp tục hoạt động | Hình TH4-4.png ghi lại zombie sau khi mất nón | Có, phù hợp với trạng thái ăn cây |
 
 
-Xét các trường hợp biên:
+** Xét các trường hợp biên
+
 Trường hợp 1: Zombie mất nón nhưng chưa chết.
 
 Zombie mất nón nhưng vẫn có thể tiếp tục di chuyển hoặc ăn cây nếu chưa bị tiêu diệt. Trường hợp này giúp kiểm tra sự khác biệt giữa trạng thái mất nón và trạng thái chết.
