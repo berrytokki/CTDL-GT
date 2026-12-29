@@ -18,7 +18,7 @@ Loại điểm thưởng: Khám phá luật ẩn (chỉ ghi nhận nếu quan s�
 | Lần | Cách thử | Dự đoán | Thực tế | Mốc |
 |---|---|---|---|---|
 | 1 |Đặt Cherry Bomb khi có  zombie ở gần, trong đó có zombie tại vị trí tâm ảnh hưởng|Zombie nằm trong vùng 3 × 3 bị tiêu diệt sau vụ nổ.|Theo quan sát của người thực hiện, zombie trong cảnh chết. Kết quả phù hợp với giả thuyết ban đầu nhưng chưa đủ để xác định chính xác ranh giới vùng nổ.|8:02–8:04|
-| 2 |Đặt Cherry Bomb khi có nhiều zombie ở gần, trong đó có zombie tại vị trí được xem là mép vùng ảnh hưởng.| Zombie nằm trong vùng 3 × 3 bị tiêu diệt sau vụ nổ. | Theo quan sát của người thực hiện, tất cả zombie trong cảnh đều chết. Kết quả phù hợp với giả thuyết ban đầu nhưng chưa đủ để xác định chính xác ranh giới vùng nổ. | 13:20–13:23 |
+| 2 |Đặt Cherry Bomb khi có nhiều zombie ở gần, trong đó có zombie tại vị trí được xem là mép vùng ảnh hưởng.| Zombie nằm trong vùng 3 × 3 bị tiêu diệt sau vụ nổ. | Theo quan sát của người thực hiện, tất cả zombie trong bán kính 3x3 đều chết. Kết quả phù hợp với giả thuyết ban đầu nhưng chưa đủ để xác định chính xác ranh giới vùng nổ. | 13:20–13:23 |
 
 ## d) Kết luận, độ phức tạp, ứng dụng khi chơi
 •	Kết luận
