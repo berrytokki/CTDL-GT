@@ -4,7 +4,7 @@ Loại điểm thưởng: Khám phá luật ẩn (chỉ ghi nhận nếu quan s�
 
 ## Ảnh cần có
 - [x] `BN3-1.png`: ngay trước khi nổ, zombie đứng ở mép vùng (màn 1-3). Mốc: 13:20
-- [x] `BN3-2.png`: ngay sau khi nổ, con nào còn sống (màn 1-3). Mốc: 13:22
+- [x] `BN3-2.png`: ngay sau khi nổ, con nào còn sống (màn 1-3). Mốc: 13:23
 
 ## a) Mô tả và mốc thời gian
 
