@@ -16,8 +16,11 @@ Người làm: **Minh** | Màn: 1-3 đến 1-4
 
 ## b) Đề xuất CTDL/giải thuật (giả thuyết)
 Giả thuyết 1: Nón và phần thân zombie được xử lý riêng khi nhận sát thương. Khi nón còn tồn tại, sát thương được tính vào nón trước.
+
 Giả thuyết 2: Khi nón hết khả năng chịu sát thương, zombie chuyển sang trạng thái không còn nón. Việc mất nón chưa đồng nghĩa với việc zombie chết.
+
 Giả thuyết 3: Trạng thái chết được kiểm tra dựa trên điều kiện máu zombie <= 0 trong code mẫu.
+
 Giả thuyết 4: Nếu zombie chưa chết, trạng thái tiếp theo phụ thuộc vào việc có cây ở phía trước hay không: có cây thì ăn cây, không có cây thì đi bộ.
 
 ```
